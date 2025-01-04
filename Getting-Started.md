@@ -1,1 +1,26 @@
-TODO
+# Prerequisites
+
+* You need to install and use [XIV Launcher](https://goatcorp.github.io/) to launch the game.
+* If you've ever installed GShade or ReShade they must be deleted as they interfere with this plugin and cause crashes. The dll files from GShade and ReShade must be deleted from your game folder
+
+# Instructions
+
+1. Add the plugin custom repository
+    1. Open the `Dalamud settings` window by pressing `Esc` or typing `/xlsettings` into chat
+    2. Go to "Experimental > Custom Plugin Repositories"
+    3. Paste `https://raw.githubusercontent.com/WesleyLuk90/ffxiv-vr/refs/heads/master/PluginRepo/pluginmaster.json` into the list
+    4. Click `+`
+    5. Click the `Save` button
+2. Install the plugin
+    1. Open the `Dalamud plugins` window by pressing `Esc` or typing `/xlplugins` into the chat
+    2. Click on `All Plugins` on the left
+    3. Search for `FFXIV VR` and expand the plugin
+    4. Click `Install`
+3. For SteamVR users (Can be skipped if you don't use SteamVR)
+    1. Open `Dalamud settings` from Step 1
+    2. Under `General`, enable `Wait for plugins before game loads`
+    3. Restart the game
+4. Start VR
+    1. Ensure your headset is on and connected
+    2. Type `/vr start` in the chat to start VR or `/vr stop` to stop VR
+    3. Options can be accessed by typing `/vr`
