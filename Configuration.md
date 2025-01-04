@@ -1,4 +1,4 @@
-# Performance
+# Tips
 - For performance, decreases the display limits in FFXIV
   - `System Configuration > ... > Display Limits > Character and Object Quantity > Minimum`
 - To remove the ghost outline around characters
