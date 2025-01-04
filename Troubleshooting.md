@@ -1,0 +1,19 @@
+## General tips
+* Disable all other plugins in Dalamud
+
+## Quest Link or Air Link
+
+## The game crashes
+Make sure GShade and Reshade are completely deleted from your game folder
+
+## Steam VR is stuck `Waiting for game`
+Make sure you've enabled `Wait for plugins before game loads` from the [Instructions](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Getting-Started)
+
+## There is a big black box blocking your view
+One of your other plugins is likely incompatible with this one, try disabling all your other plugins
+
+Reported Incompatible Plugins
+
+- Splatoon
+- vnavmesh
+- Browsingway
