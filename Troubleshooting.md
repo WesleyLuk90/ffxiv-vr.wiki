@@ -2,6 +2,7 @@
 * Disable all other plugins in Dalamud
 
 ## Quest Link or Air Link
+Restart Quest Link/Air Link and the Occulus VR Runtime Service
 
 ## The game crashes
 Make sure GShade and Reshade are completely deleted from your game folder
