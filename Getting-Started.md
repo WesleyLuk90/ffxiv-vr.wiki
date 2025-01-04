@@ -2,6 +2,8 @@
 
 * You need to install and use [XIV Launcher](https://goatcorp.github.io/) to launch the game.
 * If you've ever installed GShade or ReShade they must be deleted as they interfere with this plugin and cause crashes. The dll files from GShade and ReShade must be deleted from your game folder
+* The recommended runtime is [Virtual Desktop](https://www.vrdesktop.net/) for the best performance but any OpenXR runtime should work
+    * In your Virtual Desktop Streamer App ensure that OpenXR Runtime is set to `VDXR`
 
 # Instructions
 
