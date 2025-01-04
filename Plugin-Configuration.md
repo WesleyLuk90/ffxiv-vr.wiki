@@ -37,6 +37,8 @@ Access the plugin settings by typing `/vr` into the chat
     * Moves the UI in front of you when you turn your head far enough
 ## Controls
 
+See [Controls](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Controls) for more information
+
 ### Other
 * Left Stick Deadzone/Right Stick Deadzone
     * The left and right stick deadzones if your controllers have drift issues
