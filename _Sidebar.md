@@ -3,4 +3,5 @@
 ## [Troubleshooting](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Troubleshooting)
 ## [Configuration](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Configuration)
 ### [Plugin Settings]
+### [Controls]
 ### [Commands]
