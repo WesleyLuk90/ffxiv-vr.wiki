@@ -10,5 +10,5 @@ Layer 2: X Button is bound to Select
 ```
 Holding `Left Grip` activates Layer 2, then pressing the `X button` presses `Select`
 
-* Left Stick DPad/Right Stick DPad
+# Left Stick DPad/Right Stick DPad
 Holding a button with this action bound will make the Left or Right stick act as a DPad
