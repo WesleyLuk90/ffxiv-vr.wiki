@@ -5,7 +5,7 @@ Implemented entirely in C# using the Silk OpenXR bindings.
 Based on the original [xivr-Ex Plugin](https://github.com/ProjectMimer/xivr-Ex)
 
 
-## Features
+# Features
 
 - VR in FFXIV
 - First person mode with body view
