@@ -1,5 +1,5 @@
 ## General tips
-* If the plugin is not working, try disable all other plugins in Dalamud
+* If the plugin is not working, try disabling all other plugins in Dalamud
 
 ## Quest Link or Air Link
 Restart Quest Link/Air Link and the Occulus VR Runtime Service
