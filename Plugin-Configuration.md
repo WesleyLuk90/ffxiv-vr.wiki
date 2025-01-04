@@ -43,3 +43,32 @@ See [Controls](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Controls) for more i
 * Left Stick Deadzone/Right Stick Deadzone
     * The left and right stick deadzones if your controllers have drift issues
 
+## First Person
+* Show Body
+    * Shows your body while in first person
+* Disable Auto Face Target
+    * Disable the auto face target game setting while in first person
+* Follow Head
+    * Moves the camera to follow the movement of your characters head
+* Prevent camera from changing flying height
+    * Disables camera tilt while flying, the flying keys can still be used to fly up and down (Space, Ctrl+Space, B and Y buttons)
+* Enable hand tracking
+    * Use hand tracking to move your characters hands and fingers (Only some headsets supported)
+* Enable controller tracking
+    * Use your VR controllers to move your characters hands
+* Enable body tracking
+    * Use body tracking to move your characters hands, fingers and upper body (Only some headsets supported)
+## First Person
+* Fixed camera height
+    * Keeps the camera a fixed height relative to your character, by default this keeps the game floor matched to your actual floor
+* Height offset
+    * Adjust the fixed camera height
+* Keep the camera level
+    * Keeps the camera level with the real horizon
+* Keep the cutscene camera level
+    * Keeps the cutscene camera level with the real horizon, disable to improve cutscenes
+* Prevent camera from changing flying height
+    * Disables camera tilt while flying, the flying keys can still be used to fly up and down (Space, Ctrl+Space, B and Y buttons)
+
+## Game Config
+Can be used to change game configuration options so that they only apply when VR is active.
