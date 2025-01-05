@@ -16,3 +16,12 @@ Holding a button with this action bound will make the Left or Right stick act as
 Layer 1: Left Grip is bound to LeftStickDPad
 ```
 Holding `Left Grip` and moving your Left Stick forward will press the DPad Up button
+
+# Mouse
+The mouse can be moved by binding a key to EnableLeftMouseHold or EnableRightMouseHold. While this button is held the mouse can be moved by pointing the VR controllers. Additionally there is an option to control the mouse by moving your head under Other.
+
+The mouse buttons can be clicked by binding a button to Mouse1, Mouse2 or Mouse3.
+
+
+# Left Stick Deadzone/Right Stick Deadzone
+    * The left and right stick deadzones if your controllers have drift issues
