@@ -47,7 +47,7 @@ See [Controls](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Controls) for more i
 * Camera follows Head
     * Moves the camera to follow the movement of your characters head
 * Camera is locked to Head
-    * Locks the camera to stay in your characters head and ignores movement from the camera
+    * Locks the camera to stay in your characters head and ignores movement from moving around
 * Prevent camera from changing flying height
     * Disables camera tilt while flying, the flying keys can still be used to fly up and down (Space, Ctrl+Space, B and Y buttons)
 * Enable hand tracking
