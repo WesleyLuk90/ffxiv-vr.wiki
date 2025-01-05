@@ -24,4 +24,4 @@ The mouse buttons can be clicked by binding a button to Mouse1, Mouse2 or Mouse3
 
 
 # Left Stick Deadzone/Right Stick Deadzone
-    * The left and right stick deadzones if your controllers have drift issues
+Allows adjusting the left and right stick deadzones if your controllers have drift issues
