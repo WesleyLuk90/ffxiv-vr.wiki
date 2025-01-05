@@ -39,10 +39,6 @@ Access the plugin settings by typing `/vr` into the chat
 
 See [Controls](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Controls) for more information
 
-### Other
-* Left Stick Deadzone/Right Stick Deadzone
-    * The left and right stick deadzones if your controllers have drift issues
-
 ## First Person
 * Show Body
     * Shows your body while in first person
