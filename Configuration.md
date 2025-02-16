@@ -3,6 +3,7 @@
   - `System Configuration > ... > Display Limits > Character and Object Quantity > Minimum`
 - To remove the ghost outline around characters
   - `System Configuration > Graphics Settings -> Edge Smoothing (Anti-aliasing) > Off (or FXAA)`
+- To move at full speed in first person, disable "Use Standard Movement" and optionally disable "Disable Auto Face Target"
 
 # Commands
 
