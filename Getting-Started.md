@@ -27,3 +27,16 @@
     1. Ensure your headset is on and connected
     2. Type `/vr start` in the chat to start VR or `/vr stop` to stop VR
     3. Options can be accessed by typing `/vr`
+
+# Playing
+* Press the Home Key (default) on your keyboard to toggle between first and third person
+  * In the FFXIV settings you can enable "Character Configuration > Movement > General > Switch to 1st person view when fully zoomed in." so that you can zoom to toggle first person
+
+## Controls
+The recommended way to use this mod is with a standard controller. Switch FFXIV into controller mode in the FFIX settings under "Character Configuration". Playing using keyboard and mouse or VR controllers is possible does not work as well.
+
+### Keyboard and Mouse
+Using the mouse you can click on the UI but clicking targets does not really work. To target you need to use tab targeting and/or binding a keyboard shortcut to the controller targeting buttons.
+
+### VR Controller
+See [Controls](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Controls)
