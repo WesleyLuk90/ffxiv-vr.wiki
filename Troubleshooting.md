@@ -1,5 +1,6 @@
 ## General tips
 * If the plugin is not working, try disabling all other plugins in Dalamud
+* Try a different runtime, see [Configuring OpenXR Runtime](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Configuring-OpenXR-Runtime) for more information
 
 ## Quest Link or Air Link
 Restart Quest Link/Air Link and the Occulus VR Runtime Service
