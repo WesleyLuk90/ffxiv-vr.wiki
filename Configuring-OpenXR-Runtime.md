@@ -8,6 +8,10 @@ The recommended OpenXR runtime is VDXR through Virtual Desktop for performance, 
 1. Open SteamVR Settings on your PC
 2. OpenXR > Set SteamVR as OpenXR Runtime
 
+## SteamVR through Virtual Desktop
+1. Open the Virtual Desktop Streamer App on your PC
+2. Options > OpenXR Runtime > SteamVR
+
 ## Meta Quest Link
 1. Open the Meta Quest Link App on your PC
 2. Settings > General > Set Meta Quest Link as active
