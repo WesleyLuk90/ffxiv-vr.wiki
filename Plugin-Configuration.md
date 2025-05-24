@@ -40,8 +40,8 @@ Access the plugin settings by typing `/vr` into the chat
 See [Controls](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Controls) for more information
 
 ## First Person
-* Show Body
-    * Shows your body while in first person
+* Hide Body
+    * Hides your body while in first person
 * Disable Auto Face Target
     * Disable the auto face target game setting while in first person
 * Use Standard Movement
