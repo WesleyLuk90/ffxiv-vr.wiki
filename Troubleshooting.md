@@ -12,7 +12,9 @@ Make sure GShade and Reshade are completely deleted from your game folder
 Make sure you've enabled `Wait for plugins before game loads` from the [Instructions](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Getting-Started)
 
 ## There is a big black box blocking your view
-One of your other plugins is likely incompatible with this one, try disabling all your other plugins
+~~One of your other plugins is likely incompatible with this one, try disabling all your other plugins~~
+
+This should no longer be an issue.
 
 Reported Incompatible Plugins
 
