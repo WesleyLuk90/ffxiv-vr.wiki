@@ -4,3 +4,4 @@
 ## [Configuration](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Configuration)
 ### [Plugin Configuration](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Plugin-Configuration)
 ### [Controls](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Controls)
+## [Linux Setup](https://github.com/WesleyLuk90/ffxiv-vr/wiki/Linux-Setup)
