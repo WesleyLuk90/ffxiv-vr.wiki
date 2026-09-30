@@ -4,6 +4,10 @@
 - Areas with lots of other players like major cities cause the most lag
 - To remove the ghost outline around characters
   - `System Configuration > Graphics Settings -> Edge Smoothing (Anti-aliasing) > Off (or FXAA)`
+  - Disable DLSS/FSR upscaling
+    - `System Configuration > Graphics Settings -> Graphics Upscaling > AMD FSR`
+    - `System Configuration > Graphics Settings -> 3D Resolution Scaling > 100`
+    - `System Configuration > Graphics Settings -> Enable dynamic resolution > Off`
 - To move at full speed in first person, disable "Use Standard Movement" and optionally disable "Disable Auto Face Target"
 
 # Commands
