@@ -1,7 +1,14 @@
-# Tips
-- For performance, decreases the display limits in FFXIV
+# Improving FPS
+
+- Make sure the game's frame rate limiter isn't capping VR, the game renders one frame per eye so a 60 fps cap can limit VR to around 30 fps
+  - `System Configuration > Display Settings > Frame Rate > None`
+- In general, lower the game's graphics settings, VR renders the game twice per frame so settings that run well on a monitor may be too heavy in VR
+- Decrease the display limits
   - `System Configuration > ... > Display Limits > Character and Object Quantity > Minimum`
 - Areas with lots of other players like major cities cause the most lag
+
+# Tips
+
 - To remove the ghost outline around characters
   - `System Configuration > Graphics Settings -> Edge Smoothing (Anti-aliasing) > Off (or FXAA)`
   - Disable DLSS/FSR upscaling
