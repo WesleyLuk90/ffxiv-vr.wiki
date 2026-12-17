@@ -10,7 +10,10 @@ Install [XIVLauncher-RB](https://github.com/rankynbass/XIVLauncher.Core).
 
 Install a separate copy of [Proton-GE](https://github.com/gloriouseggroll/proton-ge-custom). **Do not** use the Proton-GE version bundled with XIVLauncher-RB, as it is known to be incompatible. You need a standalone installation.
 
-I recommend using [ProtonPlus](https://github.com/Daviano/protonplus) to install Proton-GE. This has been tested with **GE-Proton11-3**.
+I recommend using [ProtonPlus](https://github.com/Daviano/protonplus) to install Proton-GE. Which version works can depend on your setup, so if one doesn't work, try another. These versions have been reported working:
+
+- **GE-Proton10-34**
+- **GE-Proton11-3** (crashes on startup for some WiVRn users)
 
 ### VR Runtime
 
@@ -34,7 +37,7 @@ Set up your VR runtime. Tested with:
 4. Set **Wine or Proton Binary Path** to your Proton-GE installation directory. For example:
 
    ```
-   /home/yourusername/.local/share/Steam/compatibilitytools.d/Proton-GE Latest/
+   /home/<username>/.local/share/Steam/compatibilitytools.d/<proton-ge-version>/
    ```
 
 5. Under the **Debug** tab, check that the following environment variable is set in the environment information:
@@ -61,4 +64,8 @@ Set up your VR runtime. Tested with:
 
    The output should show a symlink pointing to your VR runtime (e.g., Steam VR or WiVRn/Monado). If the file is missing or points to the wrong runtime, your OpenXR runtime hasn't been set up properly.
 
-11. Start **XIVLauncher-RB** and launch the game. Start VR through the mod and it should now work.
+11. Start **XIVLauncher-RB** and launch the game.
+
+12. Turn on **Use alternative frame prediction** under **Advanced** in the plugin settings.
+
+13. Start VR through the mod and it should now work. If it doesn't, see [Troubleshooting](Troubleshooting).

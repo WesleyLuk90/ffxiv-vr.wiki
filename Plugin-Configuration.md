@@ -102,4 +102,4 @@ Can be used to change game configuration options so that they only apply when VR
 * Disable VR controllers
     * Completely disables VR controller input. Enable this option if the motion controls trigger random buttons.
 * Use alternative frame prediction
-    * Enable on Linux to workaround errors with ConvertWin32PerformanceCounterToTime
+    * Turn this on if you use Linux. It fixes the `ConvertTimeToWin32PerformanceCounter` error when starting VR.
